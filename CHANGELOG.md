@@ -4,7 +4,7 @@ All notable changes to tapedeck are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/); this project adheres to
 semantic versioning once it reaches 1.0.0.
 
-## 0.5.0 - Unreleased
+## 0.5.0 - 2026-12-22
 
 > **Upgrade note.** A cassette recorded by an earlier version that still
 > carries `anthropic-organization-id`, `anthropic-workspace-id` or

@@ -301,6 +301,16 @@ cassetteMiddleware({
 });
 ```
 
+### Cassettes recorded before 0.5.0
+
+Versions before 0.5.0 wrote every response header of a generate call to `response.metadata.headers`: organisation and workspace ids, rate-limit ceilings, `request-id`, `cf-ray`. 0.5.0 refuses to replay one that holds the account ids (`CassetteSecretError`). Re-record those cassettes, or strip the headers from single and named cassettes alike:
+
+```sh
+jq 'del(.response.metadata.headers, .interactions[]?.response.metadata.headers)' cassette.json > tmp.json && mv tmp.json cassette.json
+```
+
+If they were committed to a public repository, the ids stay in its history.
+
 ---
 
 ## Errors
