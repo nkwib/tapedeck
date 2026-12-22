@@ -1,6 +1,6 @@
 <script>
-  import Callout from '$lib/components/Callout.svelte';
-  import CassetteFlow from '$lib/components/CassetteFlow.svelte';
+  import Callout from '#lib/components/Callout.svelte';
+  import CassetteFlow from '#lib/components/CassetteFlow.svelte';
 </script>
 
 # Middleware, not a proxy

@@ -1,7 +1,7 @@
 <script>
-  import Callout from '$lib/components/Callout.svelte';
-  import CassetteFlow from '$lib/components/CassetteFlow.svelte';
-  import DemoTerminal from '$lib/components/DemoTerminal.svelte';
+  import Callout from '#lib/components/Callout.svelte';
+  import CassetteFlow from '#lib/components/CassetteFlow.svelte';
+  import DemoTerminal from '#lib/components/DemoTerminal.svelte';
 
   const demoBody = `<span class="cmt"># 1. record once — hits the live API, writes a cassette</span>
 <span class="prompt">$</span> CASSETTE_MODE=record pnpm test

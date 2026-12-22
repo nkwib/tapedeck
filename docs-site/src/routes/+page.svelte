@@ -1,5 +1,5 @@
 <script>
-  import version from '$lib/generated/version.js';
+  import version from '#lib/generated/version.js';
 </script>
 
 <svelte:head>

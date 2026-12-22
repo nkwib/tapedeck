@@ -1,5 +1,5 @@
 <script>
-  import CassetteFlow from '$lib/components/CassetteFlow.svelte';
+  import CassetteFlow from '#lib/components/CassetteFlow.svelte';
 
   let { data } = $props();
 </script>
